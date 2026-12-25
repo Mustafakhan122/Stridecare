@@ -1,0 +1,1 @@
+# StrideCare app package

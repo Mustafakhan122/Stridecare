@@ -1,0 +1,1 @@
+# StrideCare backend root
